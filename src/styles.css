@@ -1,0 +1,82 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #fafafa;
+  color: #1f2330;
+}
+
+button { font: inherit; cursor: pointer; }
+input, textarea { font: inherit; }
+
+.shell { max-width: 520px; margin: 0 auto; padding-bottom: 40px; }
+
+.top {
+  position: sticky; top: 0; z-index: 5; background: #fff;
+  border-bottom: 1px solid #e6e8ee; padding: 10px 14px;
+}
+.top h1 { margin: 0 0 8px; font-size: 22px; }
+.top nav { display: flex; gap: 6px; }
+.top nav button {
+  flex: 1; padding: 8px; border: 0; border-radius: 8px;
+  background: #f0f1f5; color: #4a5062;
+}
+.top nav button.active { background: #1f2330; color: #fff; }
+
+main { padding: 14px; }
+.muted { color: #8a90a2; }
+.error { margin: 10px 14px 0; color: #b91c1c; font-size: 14px; }
+
+.avatar {
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 50%; color: #fff; font-weight: 700; flex-shrink: 0;
+}
+
+.people { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 12px; }
+.person { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.person .avatar { outline: 3px solid #e1306c33; outline-offset: 2px; }
+
+.post { background: #fff; border: 1px solid #e6e8ee; border-radius: 10px; margin-bottom: 18px; overflow: hidden; }
+.post-head { display: flex; align-items: center; gap: 10px; padding: 10px 12px; }
+.time { color: #8a90a2; font-size: 12px; margin-left: auto; }
+.post-img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; background: #eee; }
+.post-body { padding: 10px 12px 12px; }
+.post-body p { margin: 6px 0; }
+
+.like { border: 0; background: none; font-size: 20px; padding: 0; color: #4a5062; }
+.like.on { color: #e11d48; }
+
+.comments { list-style: none; margin: 6px 0; padding: 0; font-size: 14px; }
+.comments li { margin-bottom: 3px; }
+.comment-form { display: flex; gap: 8px; border-top: 1px solid #eef0f4; padding-top: 8px; margin-top: 8px; }
+.comment-form input { flex: 1; border: 0; outline: 0; background: transparent; }
+
+.link { border: 0; background: none; color: #2563eb; padding: 0 4px; }
+.link:disabled { color: #a9b3c9; cursor: default; }
+.link.danger { color: #b91c1c; font-size: 13px; }
+
+.new { display: flex; flex-direction: column; gap: 12px; background: #fff; border: 1px solid #e6e8ee; border-radius: 10px; padding: 16px; }
+.new h2 { margin: 0; }
+.new textarea { padding: 10px; border: 1px solid #d5d8e2; border-radius: 8px; resize: vertical; }
+.new button, .login button {
+  padding: 10px; border: 0; border-radius: 8px; background: #2563eb; color: #fff;
+}
+.preview { width: 100%; max-height: 360px; object-fit: cover; border-radius: 8px; }
+
+.profile-head { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
+.profile-head h2 { margin: 0; }
+.profile-head p { margin: 4px 0 8px; }
+.ghost { padding: 6px 12px; border: 1px solid #d5d8e2; background: #fff; border-radius: 8px; }
+
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.grid img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+
+.login { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 16px; }
+.login form {
+  width: 100%; max-width: 320px; display: flex; flex-direction: column; gap: 12px;
+  background: #fff; border: 1px solid #e6e8ee; border-radius: 12px; padding: 24px;
+}
+.login h1 { margin: 0; }
+.login p { margin: 0; color: #5b6172; }
+.login input { padding: 10px; border: 1px solid #d5d8e2; border-radius: 8px; }
